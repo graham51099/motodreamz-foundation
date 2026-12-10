@@ -51,7 +51,7 @@ The mission and founding story come from the supplied Wix screenshots. No rider 
 
 ## Artwork
 
-`src/assets/logo.jpg` is the foundation's original logo, recovered without modification from its verified PayPal donation page. It is served locally and displayed against the cream background with CSS blending. No third-party stock photography or generated artwork is used in the final website.
+`src/assets/logo.svg` is the website logo, recreated as vector paths from the clearer logo in the owner's supplied Wix screenshot. It preserves the rider, cross, and lettering, has a transparent background, and contains no embedded raster images or font dependencies. It stays sharp at any display size. The older 400-pixel `logo.jpg` from the verified PayPal page is retained as a reference but is no longer displayed. No third-party stock photography or AI-generated artwork is used in the final website.
 
 ## Deployment
 

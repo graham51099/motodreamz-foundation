@@ -249,7 +249,6 @@ svg {
 .logo-heading img {
   display: block;
   width: 100%;
-  mix-blend-mode: multiply;
 }
 .rider-mark {
   display: block;
