@@ -20,18 +20,17 @@ PayPal checkout uses the foundation's supplied public hosted button ID `BGPGYJMR
 
 `instagramUrl` controls all Instagram links centrally. If empty, a working email contact appears instead. Set it to the foundation's confirmed HTTPS Instagram profile URL and rebuild. External Instagram links open a new tab with `noopener noreferrer` and an accessible label.
 
-## Connect the domain while keeping it at Wix
+## Domain
 
-The initial deployment uses https://graham51099.github.io/motodreamz-foundation/. No domain or email DNS changes are made by this repository.
+The site is served at https://motodreamzfoundation.org/. The domain is registered and its DNS is managed at Wix; only the website is hosted on GitHub Pages. Keep the Wix domain renewal enabled.
 
-When ready to switch:
+DNS at Wix:
 
-1. Export all DNS records from Wix, including MX, SPF, DKIM, DMARC, and Google verification records. Public DNS queries are not a complete backup.
-2. Verify `motodreamzfoundation.org` under the personal GitHub account's **Settings > Pages**, adding GitHub's generated TXT record at Wix.
-3. Add `motodreamzfoundation.org` in this repository's **Settings > Pages > Custom domain** before changing the web DNS.
-4. Change `canonicalBase` to `https://motodreamzfoundation.org/` and `customDomain` to `motodreamzfoundation.org` in `site.config.json`, then push to main.
-5. At Wix, replace only the root website A records with GitHub Pages' current documented addresses. Set the `www` CNAME to `graham51099.github.io` (no repository path). Remove conflicting root/`www` web records. Keep all email and verification records.
-6. Wait for the DNS check and certificate, then enable **Enforce HTTPS** in GitHub Pages. Test both domain variants and send/receive email before canceling the Wix website plan. Keep Wix domain renewal enabled.
+- Root (`motodreamzfoundation.org`): four A records with the GitHub Pages addresses below.
+- `www`: CNAME to `graham51099.github.io` (no repository path).
+- MX, TXT, and `_domainkey`/`_dmarc`/`sg` records belong to email and domain verification. Do not change them for website work.
+
+On GitHub the domain is set in this repository's **Settings > Pages > Custom domain**, and `canonicalBase` and `customDomain` in `site.config.json` match it.
 
 Current GitHub Pages IPv4 addresses (verify against the linked docs before changing DNS):
 
