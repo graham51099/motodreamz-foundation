@@ -52,9 +52,7 @@ The mission and founding story come from the supplied Wix screenshots. No rider 
 
 ## Artwork
 
-`src/assets/rider.png` is a cleaned interpretation of the rider silhouette from the owner's supplied screenshot, produced with the built-in image generation tool. The website wordmark is HTML/CSS. Replace the rider with the original logo export if an exact match is available.
-
-Image prompt: “Extract only the small black airborne motocross rider-and-bike silhouette from the supplied website screenshot, preserve its pose, remove all browser UI and text, and use a transparent background.”
+`src/assets/logo.jpg` is the foundation's original logo, recovered without modification from its verified PayPal donation page. It is served locally and displayed against the cream background with CSS blending. No third-party stock photography or generated artwork is used in the final website.
 
 ## Deployment
 

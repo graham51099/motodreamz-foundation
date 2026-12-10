@@ -241,6 +241,16 @@ svg {
   color: var(--muted);
   margin-bottom: 20px;
 }
+.logo-heading {
+  max-width: 780px;
+  margin: 0 auto 28px;
+  line-height: 1;
+}
+.logo-heading img {
+  display: block;
+  width: 100%;
+  mix-blend-mode: multiply;
+}
 .rider-mark {
   display: block;
   width: 190px;
