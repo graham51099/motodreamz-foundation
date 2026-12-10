@@ -1,0 +1,44 @@
+[
+  {
+    "file": "index.html",
+    "source": "home.html",
+    "active": "home",
+    "title": "MotoDreamz Foundation | Faith. Community. Motocross.",
+    "description": "MotoDreamz Foundation Inc. helps remove financial barriers so underserved youth can pursue motocross, grow in confidence, and find community."
+  },
+  {
+    "file": "about.html",
+    "source": "about.html",
+    "active": "about",
+    "title": "Our Story | MotoDreamz Foundation",
+    "description": "Born from a conversation between two friends, MotoDreamz Foundation is a Christ-centered ministry helping young people chase their passion for motocross."
+  },
+  {
+    "file": "donate.html",
+    "source": "donate.html",
+    "active": "donate",
+    "title": "Donate | MotoDreamz Foundation",
+    "description": "Help fuel a kid’s dream. Support MotoDreamz Foundation’s mission to remove financial barriers to youth motocross. Donate securely through PayPal."
+  },
+  {
+    "file": "privacy.html",
+    "source": "privacy.html",
+    "active": "privacy",
+    "title": "Privacy Policy | MotoDreamz Foundation",
+    "description": "How MotoDreamz Foundation handles website visits, email inquiries, and information associated with PayPal donations."
+  },
+  {
+    "file": "accessibility.html",
+    "source": "accessibility.html",
+    "active": "accessibility",
+    "title": "Accessibility | MotoDreamz Foundation",
+    "description": "MotoDreamz Foundation’s commitment to a website that is accessible and usable, and how to contact us for help."
+  },
+  {
+    "file": "404.html",
+    "source": "404.html",
+    "active": "not-found",
+    "title": "Page Not Found | MotoDreamz Foundation",
+    "description": "Find your way back to MotoDreamz Foundation’s home page, story, and donation page."
+  }
+]

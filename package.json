@@ -1,0 +1,11 @@
+{
+  "name": "motodreamz-foundation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MotoDreamz Foundation Inc. — a static website for GitHub Pages",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "python -m http.server 4173 --bind 127.0.0.1 --directory dist"
+  }
+}
